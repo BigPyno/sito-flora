@@ -84,6 +84,12 @@ CATS = [
               ("O-ring", None, ["O-ring con corda in pollici", "O-ring con corda metrica"])]),
 ]
 
+# Dimensioni reali delle foto categoria: width/height nell'HTML devono rispettarne
+# le proporzioni, altrimenti il browser riserva un riquadro sbagliato.
+IMG_SIZE = {"tubi-oleodinamici": (1309, 938), "nipples-e-adattatori": (921, 422),
+            "innesti-rapidi": (851, 688), "componenti-oleodinamici": (981, 797),
+            "guarnizioni": (884, 675)}
+
 SETTORI = [("1-05.svg", "Agricolo"), ("1-06.svg", "Industriale"), ("1-07.svg", "Eolico"),
            ("1-08.svg", "Nautico"), ("1-09.svg", "Automotive")]
 
@@ -503,7 +509,7 @@ def categoria(c):
         <p class="lead">{c['hero']}</p>
       </div>
       <div class="p-hero-img zoom">
-        <img src="{p}assets/img/{c['slug']}.webp" alt="{c['nome']} CORAR" width="900" height="650">
+        <img src="{p}assets/img/{c['slug']}.webp" alt="{c['nome']} CORAR" width="{IMG_SIZE[c['slug']][0]}" height="{IMG_SIZE[c['slug']][1]}">
       </div>
     </div>
   </section>
