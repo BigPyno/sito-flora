@@ -26,41 +26,39 @@ AR = ('<svg class="ar" width="16" height="16" viewBox="0 0 24 24" fill="none" st
       '<path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>')
 
 CATS = [
-    dict(slug="tubi-oleodinamici", nome="Tubi oleodinamici",
+    dict(slug="tubi-oleodinamici", nome="Tubi e Raccordi",
          breve="Tubi per alta e bassa pressione, spiralati, termoplastici e in acciaio, con ghiere, codoli e protezioni per il montaggio completo della linea.",
-         hero="Tubi flessibili e rigidi per ogni linea oleodinamica, dalla bassa pressione alle applicazioni spiralate ad alta portata, con tutta la raccorderia a pressare necessaria a chiudere l'assemblaggio in casa.",
+         hero=("Tubi flessibili e rigidi per ogni impianto oleodinamico, dalla bassa pressione alle applicazioni "
+               "spiralate ad altissima pressione, con tutta la raccorderia a pressare necessaria per assemblare ogni "
+               "tipo di impianto. Inoltre offriamo il servizio di creazione di tubi oleodinamici o kit tubi, secondo "
+               "le esigenze del cliente."),
          intro=("La famiglia dei tubi oleodinamici è il cuore dell'assortimento CORAR: gomma sintetica con trecce "
                 "d'acciaio, versioni compact a raggio di curvatura ridotto, spiralati per le pressioni più elevate, "
                 "termoplastici e PTFE per le applicazioni speciali. A magazzino trovi anche il tubo di acciaio per "
-                "impianti, le protezioni e tutta la raccorderia a pressare, così da preparare la linea completa "
-                "senza passare da più fornitori."),
-         sub=[("Alta pressione in gomma", None, ["Tubo 1SN / R1AT e 2SN / R2AT", "Tubo compact 1SC, 2SC e PREMIER"]),
-              ("Spiralati", None, ["Tubo spiralato 4SP / 4SH", "4SH COMPACT e R15"]),
-              ("Termoplastici e speciali", None, ["Tubo R7 termoplastico", "Tubo per idropulitrice", "Tubo alta temperatura e PTFE"]),
+                "impianti, le protezioni e tutta la raccorderia a pressare, così da avere le basi."),
+         sub=[("Tubi di Linea", None, ["Tubo 1SN / R1AT e 2SN / R2AT", "Tubo compact 1SC, 2SC e PREMIER", "Tubo per idropulitrice"]),
+              ("Tubi Spiralati", None, ["Tubo spiralato 4SP / 4SH", "4SH COMPACT e R15"]),
+              ("Termoplastici e speciali", None, ["Tubo R7 termoplastico", "Tubo per idropulitrice", "Tubo alta temperatura e PTFE", "Tubi di acciaio per impianti"]),
               ("Aspirazione e bassa pressione", None, ["Tubo di aspirazione R4", "Tubo bassa pressione R6", "Tubo carburante"]),
-              ("Tubo di acciaio e protezioni", None, ["Tubo di acciaio per impianti oleodinamici", "Protezioni per tubo"]),
-              ("Raccordi a pressare", None, ["Ghiere a pressare e fascette stringitubo", "Codoli a pressare e giunzioni tubo/tubo", "Flange, semiflange e guarnizioni"])]),
+              ("Raccordi speciali", None, ["Raccordi Interlock", "Raccorderia per Tubi a 6 spirali"]),
+              ("Raccordi a pressare", None, ["Ghiere a pressare e fascette stringitubo", "Raccordi a pressare di ogni filettatura", "Flange SAE 3000, SAE 6000 e Supercat"])]),
     dict(slug="nipples-e-adattatori", nome="Nipples e adattatori",
          breve="Nippleria e adattatori in tutte le principali filettature, per collegare fra loro standard diversi senza compromessi di tenuta.",
          hero="Nippleria e adattatori per collegare filettature GAS, JIC, metriche, ORFS e DIN, con le combinazioni di passaggio più richieste sempre disponibili a magazzino.",
          intro=("Quando due componenti parlano standard diversi, serve il pezzo giusto e serve subito. CORAR tiene a "
-                "magazzino la nippleria nelle filettature più diffuse e una gamma completa di adattatori di passaggio, "
-                "comprese le rondelle di tenuta e gli occhi nelle versioni con tubo corto e lungo."),
-         sub=[("Filettature", None, ["GAS - BSPP 60° + rondelle", "JIC 74°", "Metrica 60° + rondelle", "ORFS"]),
-              ("Nippleria DIN", None, ["Nippleria DIN nelle misure di serie"]),
-              ("Adattatori di passaggio", None, ["GAS/JIC e GAS/METRICO", "GAS/ORFS e GAS/DIN", "GAS/Flange SAE e JIC/ORFS"]),
-              ("Occhi", None, ["Occhi GAS e metrici", "Occhi con tubi corti e lunghi"])]),
+                "magazzino la nippleria nelle filettature più diffuse e una gamma completa di adattatori di passaggio."),
+         sub=[("Nippleria varia", None, ["GAS 60°", "JIC 74°", "Metrica 60°", "ORFS"]),
+              ("Nippleria DIN", None, ["Nippleria DIN", "Nippleria per cilindri oleodinamici", "Nippleria per impianti rigidi"]),
+              ("Adattatori di passaggio", None, ["GAS/JIC e GAS/METRICO", "GAS/ORFS e GAS/DIN", "GAS/Flange SAE e JIC/ORFS"])]),
     dict(slug="innesti-rapidi", nome="Innesti rapidi",
          breve="Innesti a valvola, a faccia piana e per idropulitrice, con i relativi tappi di protezione.",
          hero="Innesti rapidi per collegare e scollegare le linee in sicurezza, nelle versioni a valvola, a faccia piana e dedicate all'idropulitrice.",
          intro=("Gli innesti rapidi sono il punto in cui l'impianto viene aperto e richiuso ogni giorno: per questo "
                 "contano la tenuta, la facilità di aggancio e la protezione dalle impurità. La gamma comprende le "
-                "versioni a valvola, quelle a faccia piana per i circuiti dove la pulizia è critica, le esecuzioni "
-                "per idropulitrice e i tappi di protezione dedicati."),
-         sub=[("Innesti a valvola", None, ["Serie a valvola nelle misure di serie"]),
-              ("Innesti a faccia piana", None, ["Esecuzione flat face, a ridotta perdita di fluido"]),
-              ("Innesti per idropulitrice", None, ["Innesti e accessori dedicati al lavaggio in pressione"]),
-              ("Accessori", None, ["Tappi per innesti rapidi", "Giunti girevoli"])]),
+                "versioni a valvola, quelle a faccia piana."),
+         sub=[("Innesti a valvola", None, ["Serie normale", "Serie migliorata"]),
+              ("Innesti a faccia piana", None, ["Serie normale", "Serie migliorata"]),
+              ("Accessori", None, ["Tappi per innesti rapidi", "Multi supporto"])]),
     dict(slug="componenti-oleodinamici", nome="Componenti oleodinamici",
          breve="Distributori, pompe, motori orbitali, valvole, strumenti di controllo pressione e accessori per il serbatoio.",
          hero="Distributori, pompe, motori, valvole e strumentazione: i componenti che governano portata, pressione e movimento dell'impianto.",
@@ -69,11 +67,11 @@ CATS = [
                 "delle valvole di controllo, gli strumenti per la lettura della pressione e gli accessori per il "
                 "serbatoio e lo scambio termico."),
          sub=[("Distributori", None, ["Distributori monoblocco", "Distributori rotativi", "Distributori con regolatore di flusso"]),
-              ("Pompe e trasmissione", None, ["Pompe ad ingranaggi gruppo 1 e accessori", "Moltiplicatori di giri"]),
+              ("Pompe e trasmissione", None, ["Pompe ad ingranaggi", "Moltiplicatori di giri"]),
               ("Motori", None, ["Motori orbitali serie OP, OR e OM", "Motori idraulici serie MM"]),
-              ("Valvole", None, ["Valvole di blocco e unidirezionali", "Regolatori di flusso, anche prioritari", "Valvole di massima pressione e overcenter"]),
+              ("Valvole di controllo", None, ["Valvole di blocco e unidirezionali", "Regolatori di flusso, anche prioritari", "Valvole di massima pressione e overcenter"]),
               ("Controllo pressione", None, ["Manometri", "Tubi capillari e raccorderia", "Nippleria per controllo pressione"]),
-              ("Serbatoio e scambio termico", None, ["Filtri olio, tappi livello e sfiato", "Scambiatori aria/olio e accessori", "Deviatori, rubinetti e collari fermatubo"])]),
+              ("Serbatoio e scambio termico", None, ["Filtri olio, tappi livello e sfiato", "Scambiatori aria/olio e accessori"])]),
     dict(slug="guarnizioni", nome="Guarnizioni",
          breve="Guarnizioni e raschiatori per cilindri, anelli di tenuta e O-ring in corda metrica e in pollici.",
          hero="Guarnizioni, raschiatori, anelli di tenuta e O-ring per la manutenzione e la revisione dei cilindri oleodinamici.",
@@ -105,7 +103,9 @@ def head(titolo, descr, p=""):
 <meta property="og:title" content="{titolo}">
 <meta property="og:description" content="{descr}">
 <meta property="og:type" content="website">
-<link rel="icon" href="{p}assets/img/logo-corar.png">
+<link rel="icon" href="{p}favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="{p}assets/img/favicon-512.png">
+<link rel="apple-touch-icon" href="{p}assets/img/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -128,6 +128,7 @@ def header(active, p=""):
     <button class="burger" type="button" aria-label="Apri il menu" aria-expanded="false"><span></span></button>
     <nav class="nav" aria-label="Menu principale">
       <a href="{p}index.html"{cur('home')}>Home</a>
+      <a href="{p}index.html#storia">Chi siamo</a>
       <div class="has-drop">
         <button class="drop-toggle" type="button" aria-expanded="false">Prodotti
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"
@@ -168,6 +169,7 @@ def footer(p=""):
         <h5>Navigazione</h5>
         <ul>
           <li><a href="{p}index.html">Home</a></li>
+          <li><a href="{p}index.html#storia">Chi siamo</a></li>
           <li><a href="{p}prodotti.html">Prodotti</a></li>
           <li><a href="{p}catalogo.html">Richiedi il catalogo</a></li>
           <li><a href="{p}contatti.html">Contatti</a></li>
@@ -249,7 +251,7 @@ def sezione_catalogo(p="", chiaro=False):
 
 
 def fascia_vantaggi(p=""):
-    v = [("1-10.svg", "Magazzino sempre fornito", "Oltre 500 m² di disponibilità a magazzino per migliaia di prodotti sempre pronti alla spedizione."),
+    v = [("1-10.svg", "Magazzino sempre fornito", "Oltre 800 m² di disponibilità a magazzino per migliaia di prodotti sempre pronti alla spedizione."),
          ("1-14.svg", "Qualità garantita", "Solo prodotti dei migliori marchi del settore oleodinamico, selezionati e testati."),
          ("1-12.svg", "Supporto tecnico", "Consulenza specializzata per individuare il componente più adatto all'applicazione."),
          ("1-11.svg", "Spedizioni rapide", "Consegne in tutta Italia ed Europa, sicure e puntuali, con i migliori corrieri.")]
@@ -262,7 +264,7 @@ def fascia_vantaggi(p=""):
 # --------------------------------------------------------------------------- HOME
 def home():
     stats = [("1-01.svg", "30+", "Anni di esperienza"), ("1-02.svg", "10.000+", "Prodotti disponibili"),
-             ("1-03.svg", "500 m²", "Magazzino fornito"), ("1-04.svg", "Spedizioni", "in tutta Italia")]
+             ("1-03.svg", "800 m²", "Magazzino fornito"), ("1-04.svg", "Spedizioni", "rapide in tutta Europa")]
     stats_html = "".join(
         f'<div class="stat zoom" data-delay="{i}"><img src="assets/icons/{ic}" alt="" width="46" height="46">'
         f'<strong>{n}</strong><span>{t}</span></div>' for i, (ic, n, t) in enumerate(stats))
@@ -303,9 +305,9 @@ def home():
 
     cat_html = cat_card(CATS[0], True) + "".join(cat_card(c) for c in CATS[1:])
 
-    plus = [("1-10.svg", "Magazzino sempre fornito", "Oltre 500 m² di disponibilità a magazzino per migliaia di prodotti sempre pronti."),
+    plus = [("1-10.svg", "Magazzino sempre fornito", "Oltre 800 m² di disponibilità a magazzino per migliaia di prodotti sempre pronti."),
             ("1-11.svg", "Spedizioni veloci", "Collaboriamo con i migliori corrieri per consegne rapide in tutta Italia ed Europa."),
-            ("1-12.svg", "Supporto tecnico", "Il nostro team è sempre disponibile per consulenze e assistenza dedicata."),
+            ("1-12.svg", "Supporto tecnico", "Il nostro staff tecnico è pronto a creare tubi o impianti in base alle tue esigenze."),
             ("1-13.svg", "Esperienza consolidata", "Da oltre trent'anni al fianco di aziende e professionisti dell'oleodinamica.")]
     # Le icone sono già nel rosso del marchio (#e20613): nessun filtro, nessuna approssimazione.
     plus_html = "".join(
@@ -325,11 +327,7 @@ def home():
         <h1>Componenti oleodinamici per ogni settore industriale</h1>
         <p class="lead">Da oltre trent'anni CORAR fornisce componenti oleodinamici, assistenza tecnica e soluzioni
           affidabili per impianti e applicazioni industriali. Tubi, raccordi, innesti rapidi, componenti e
-          guarnizioni: un'ampia gamma, supporto tecnico e spedizioni in tutta Italia.</p>
-        <div class="hero-actions">
-          <a class="btn btn--rosso" href="catalogo.html">Richiedi il catalogo {AR}</a>
-          <a class="btn btn--chiaro" href="contatti.html">Contattaci</a>
-        </div>
+          guarnizioni: un'ampia gamma di prodotti, supporto tecnico e spedizioni in tutta Europa.</p>
       </div>
       <div class="hero-media">
         <span class="hero-arc" aria-hidden="true"></span>
