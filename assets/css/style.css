@@ -117,7 +117,9 @@ p  { margin: 0 0 18px; }
   min-height: var(--header-h);
   display: flex; align-items: center; justify-content: space-between; gap: 24px;
 }
-.logo img { height: 50px; width: auto; }
+.logo img { height: 66px; width: auto; }
+/* l'header è fisso: le ancore (es. Chi siamo) non devono finirci sotto */
+html { scroll-padding-top: var(--header-h); }
 
 .nav { display: flex; align-items: center; gap: 34px; }
 .nav a {
@@ -569,7 +571,7 @@ input::placeholder, textarea::placeholder { color: #98a0b2; }
    ========================================================================== */
 @media (max-width: 880px) {
   .site-header { background: #fff; }
-  .logo img { height: 42px; }
+  .logo img { height: 52px; }
 
   /* Pannello del menu */
   .nav { padding: 4px 20px 22px; }
